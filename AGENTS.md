@@ -17,3 +17,7 @@ non-reserved reviews use distinct logical passes, not mandatory distinct
 sessions or executor identities. Destructive disposal and corpus admission
 remain reserved and retain their declared authority gates. Re-read protected
 INTELLECT authority before relying on this projection; drift fails closed.
+
+## Bounded-turn continuity
+
+Apply [GCL-AGENT-CONTINUITY-001@1.0.0](https://github.com/grandchallenge/INTELLECT/blob/99b645f08888220e7d5f72186c79e94a99a983c9/governance/agent_execution/GCL-AGENT-CONTINUITY-001.md). Bind exact heads, durably checkpoint substantive results, recover interruptions, and continue until completion or a named genuine boundary. Preserve the activation gate, immutable imported snapshot, corpus admission and destructive-disposal reservations. This binding does not activate the repository or start TC-FIXTURE-006. Local adoption: `.gcl/agent-continuity.json`.
